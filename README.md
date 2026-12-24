@@ -52,5 +52,9 @@ time,rate
 ## Repository
 
 ```
-No1MLEngineer/haql-forecast (private)
+haql-lab/haql-forecast
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).

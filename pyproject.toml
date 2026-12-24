@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "haql-forecast"
+version = "0.1.0"
+description = "Decline curve analysis — Arps and Duong production forecasting with EUR estimation."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "haql", url = "https://github.com/haql-lab" }]
+license = { file = "LICENSE" }
+keywords = ["oil", "gas", "reservoir", "engineering", "haql"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.scripts]
+haql-forecast = "haql_forecast.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/haql-lab/haql-forecast"
+Repository = "https://github.com/haql-lab/haql-forecast"
+Issues = "https://github.com/haql-lab/haql-forecast/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["haql_forecast"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/haql_forecast", "/README.md", "/LICENSE"]
