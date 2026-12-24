@@ -1,4 +1,6 @@
 __pycache__/
 *.pyc
 .DS_Store
-*.png
+*.pngdist/
+.pytest_cache/
+*.egg-info/
